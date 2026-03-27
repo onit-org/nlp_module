@@ -2,7 +2,7 @@
 
 A scalable Python FastAPI platform that intelligently matches user requirements with relevant service providers using advanced algorithms and scoring mechanisms.
 
-## 🚀 Features
+## Features
 
 - **FastAPI Backend**: High-performance async API with automatic documentation
 - **Intelligent Matching Algorithm**: Rule-based scoring system with configurable weights
@@ -11,7 +11,7 @@ A scalable Python FastAPI platform that intelligently matches user requirements 
 - **Comprehensive Testing**: pytest-based test suite
 - **Interactive Documentation**: Swagger UI and ReDoc integration
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Backend Components
 - **FastAPI Application**: Async RESTful API with middleware and error handling

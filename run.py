@@ -17,10 +17,10 @@ if __name__ == "__main__":
     reload = os.getenv("RELOAD", "true").lower() == "true"
     log_level = os.getenv("LOG_LEVEL", "info")
     
-    print("🚀 Starting Requirement-to-Service-Provider Matching Platform API")
-    print(f"📍 Server will be available at: http://{host}:{port}")
-    print(f"📚 API Documentation: http://{host}:{port}/docs")
-    print(f"🔄 Reload mode: {'enabled' if reload else 'disabled'}")
+    print(" Starting Requirement-to-Service-Provider Matching Platform API")
+    print(f" Server will be available at: http://{host}:{port}")
+    print(f" API Documentation: http://{host}:{port}/docs")
+    print(f" Reload mode: {'enabled' if reload else 'disabled'}")
     print("=" * 60)
     
     # Run the server
